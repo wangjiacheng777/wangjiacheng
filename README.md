@@ -1,2 +1,3 @@
 # wangjiacheng
 基于Pygamezero平台的小游戏设计
+代码中引用的图片可以按自己的要求添加
